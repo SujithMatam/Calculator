@@ -17,5 +17,5 @@ function calculate(){
 }
 
 function removeLast() {
-    display.value = display.value.slice(0, -1);  // Removes the last character
+    display.value = display.value.slice(0, -1); 
 }
